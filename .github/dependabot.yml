@@ -1,0 +1,15 @@
+version: 2
+updates:
+- package-ecosystem: pip
+  directory: /gurobi1100/linux64
+  schedule:
+    interval: weekly
+  groups:
+    pip-version-updates:
+      applies-to: version-updates
+      patterns:
+      - '*'
+    pip-security-updates:
+      applies-to: security-updates
+      patterns:
+      - '*'
